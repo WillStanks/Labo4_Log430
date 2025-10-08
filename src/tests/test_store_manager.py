@@ -60,7 +60,7 @@ def test_stock_flow(client):
     logger.debug(f"Stock verified: {stock_data['quantity']} units")
     
     # Create a user for the order
-    user_data = {'name': 'Test User', 'email': 'test@example.com'}
+    user_data = {'name': 'Test User 2', 'email': 'test@example.com'}
     response = client.post('/users',
                           data=json.dumps(user_data),
                           content_type='application/json')
