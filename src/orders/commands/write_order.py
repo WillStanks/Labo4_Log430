@@ -26,7 +26,7 @@ def add_order(user_id: int, items: list):
         start_time = time.time()
         # optimiser
         product_prices = {}
-        product_ids = [1, 2, 3] # Collectez le product_id de chaque OrderItem
+        product_ids = [item['product_id'] for item in items] # Collectez le product_id de chaque OrderItem
         products = session.query(Product).filter(Product.id.in_(product_ids)).all()
         for product in products:
             product_prices[product.id] = product.price
